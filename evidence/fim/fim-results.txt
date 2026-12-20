@@ -1,0 +1,17 @@
+Wazuh FIM Practice - SHA-256 Experiment
+
+File: monitored_file.txt
+
+Original SHA-256:
+00d451533f1991d5b4db4176d5620720e42c9e037749eb028318f8b172c83085
+
+Modified SHA-256:
+97ba687f2970defad7f9d2a5a47c5a041459ec69b763a28f68e9038d41d11f5e
+
+Observation:
+The SHA-256 hash changed after modifying the file.
+This confirms that the file content changed.
+
+Test type:
+Manual SHA-256 integrity verification.
+Not a native Wazuh alert.
