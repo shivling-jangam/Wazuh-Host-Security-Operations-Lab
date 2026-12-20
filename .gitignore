@@ -1,0 +1,12 @@
+# Local environment and sensitive lab material
+.DS_Store
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+private/
+# Temporary files
+*.tmp
+*.log
