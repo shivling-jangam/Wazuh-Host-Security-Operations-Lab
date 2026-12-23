@@ -55,3 +55,12 @@ Note: This was not an authenticated veulnerability scan or a Wazuh-generated vul
 ## Lab Reference
 
 TryHackMe Exploring Wazuh: https://tryhackme.com/room/exploringwazuh
+
+
+## Author
+
+**Shivling Jangam**  
+B.Tech AI & ML Student | Aspiring SOC Analyst
+
+- GitHub: [shivling-jangam](https://github.com/shivling-jangam)
+- LinkedIn: [Shivling Jangam](https://www.linkedin.com/in/shivling-jangam-55a37a415/)
